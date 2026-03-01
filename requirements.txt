@@ -1,0 +1,14 @@
+flask==3.0.2
+requests==2.31.0
+python-dotenv==1.0.1
+
+langchain==0.2.16
+langchain-community==0.2.16
+langchain-text-splitters==0.2.4
+chromadb==0.5.5
+
+sentence-transformers==3.0.1
+torch>=2.2.0
+
+#local LLM
+ollama==0.3.1
